@@ -17,7 +17,7 @@ Material:
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: 3001
+  m_CustomRenderQueue: 2001
   stringTagMap: {}
   disabledShaderPasses: []
   m_LockedProperties: 
@@ -30,7 +30,7 @@ Material:
     - _AerosoleDensityFalloff: 6
     - _AtmosphereDensity: 6000
     - _AtmosphereDensityFalloff: 1
-    - _AtmosphereThickness: 20
+    - _AtmosphereThickness: 30
     m_Colors: []
   m_BuildTextureStacks: []
 --- !u!114 &7806119604534735667
